@@ -1,0 +1,16 @@
+// Custom.scss
+/// Importante: El orden de las importaciones es crucial para que las personalizaciones funcionen correctamente con Bootstrap.
+
+// 1. funciones primero (para que pueda manipular colores, SVG, cálculos, etc.)
+@import "../../../node_modules/bootstrap/scss/functions";
+
+
+// 2. Anulacion de variables antes de importar Bootstrap
+@import "./base/variables";
+//@import "./base/mixins";
+
+
+// Esta línea importa todos los estilos de Bootstrap en tu archivo SCSS,
+// permitiéndote usar sus clases y utilidades en tu proyecto.
+@import '../../../node_modules/bootstrap/scss/bootstrap.scss';
+

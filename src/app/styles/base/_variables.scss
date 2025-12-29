@@ -1,0 +1,78 @@
+
+// _variables.scss - Sobrescribe variables de Bootstrap
+// valores reutilizables (como colores, fuentes, tamaños, etc.).
+
+// Colores de marca
+// Colores base personalizados
+$primary: #0B1120; 
+$secondary: #020617; 
+$success: #22c55e; 
+$warning: #ffe69c; 
+$danger: #ebabb1; 
+$info: #9eeaf9; 
+$light: #F3F6F7; 
+$dark: #4B4B4B;
+
+
+
+
+// Redefinir el mapa de tema de Bootstrap con tus colores
+$theme-colors: (
+  "primary":   $primary,
+  "secondary": $secondary,
+  "success":   $success,
+  "danger":    $danger,
+  "warning":   $warning,
+  "info":      $info,
+  "light":     $light,
+  "dark":      $dark
+);
+
+
+// Colores de tema
+$body-bg: $light;
+$body-color: $dark;
+
+// Tipografía
+// Fuente base de google fonts
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&family=Inconsolata:wght@200..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+$font-family-sans-serif: 'Roboto', 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+$font-family-base: $font-family-sans-serif;
+$font-weight-base: 400;
+$font-weight-bold: 700;
+
+$font-size-base: 0.95rem;
+$h1-font-size: 2.5rem;
+
+// Espaciado
+$spacer: 1rem;
+
+// Bordes
+$border-radius: 0.3rem;
+$border-radius-sm: 0.25rem;
+$border-radius-lg: 0.75rem;
+
+/// Alertas
+$alert-margin-bottom: 0.6rem;
+$alert-padding-y: 0.7rem;
+
+
+$form-label-margin-bottom: .1rem;
+
+/// Fondo para el dashBoard
+.bg-dashboard{
+  background-color: lighten($primary, 31%) !important;;
+}
+
+
+/// Validacion Control
+.validacionError{
+    border-color: #{shade-color($danger, 0%)};
+    padding-right: calc(1.5em + .75rem);
+}
+
+
+.validacionOk{
+    border-color: #{shade-color($success, 0%)};
+    padding-right: calc(1.5em + .75rem);
+}

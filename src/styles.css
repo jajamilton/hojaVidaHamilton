@@ -1,1 +1,3 @@
 /* You can add global styles to this file, and also import other style files */
+/* Importacion de componestes y estilos modificados a partir de boostrapp */ 
+@import '../src/app/styles/styles.css';
